@@ -1,0 +1,26 @@
+# Manual pre-check on GitHub-hosted Apple Silicon macOS runners: scripts/artifact/ci-macos.sh.
+name: verbatim-macos
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "macOS runner label (Apple Silicon)"
+        default: "macos-15"
+jobs:
+  verbatim:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain none
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+      - name: Build and test
+        run: RUSTFLAGS="-C target-cpu=apple-m1" bash scripts/artifact/ci-macos.sh --test-threads 2 --log-dir "$RUNNER_TEMP/verbatim-logs"
+      - name: Logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verbatim-ci-logs
+          path: ${{ runner.temp }}/verbatim-logs

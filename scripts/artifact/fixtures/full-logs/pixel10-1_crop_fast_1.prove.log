@@ -1,0 +1,13 @@
+# platform: EPYC 9755 16c (AVX-512)
+# low_memory: 0
+file: pixel10-1.jpg
+mode: fast
+image: 3072x4080 4:2:0, 48960 MCUs (192x255)
+edit: crop 768,1024,1536,2032 (published: 12192 MCUs, 73152 blocks)
+setup: 0.570 s
+witness generation: 0.235 s (file witness 0.118 s, online phase 0.117 s)
+prove: 0.811 s
+verify: 0.036 s (accepted)
+proof bytes: 556692
+peak RSS: 8042578 KiB
+digest: fa08f733d42eadab458e6aad3533802caec50b6f1f630c584bb115e2e8f0e1d5

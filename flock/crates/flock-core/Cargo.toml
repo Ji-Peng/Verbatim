@@ -1,0 +1,64 @@
+[package]
+name = "flock-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Protocol library and verifier for the Flock R1CS-over-GF(2) PIOP."
+
+[features]
+# Count hash invocations (Merkle leaf/pair compressions, FS transcript
+# absorption and squeezes, PoW evaluations) via global relaxed atomics. Counts
+# whichever hash each component is configured with. See `flock_hash::HashKind`. Off
+# by default; used by flock-prover's benches/verifier_hash_count.rs.
+hash-count = ["flock-merkle/hash-count", "flock-transcript/hash-count"]
+
+# Count F128 multiplications and inversions via global relaxed atomics, so the
+# verifier's arithmetic can be attributed per routine. Reports BOTH the native
+# mul count (inversions are ~255 muls each) and the circuit constraint count
+# (an inversion is one witnessed constraint) -- they rank routines differently.
+# Off by default; used by flock-prover's benches/verifier_mul_count.rs.
+mul-count = ["flock-field/mul-count"]
+
+# Compile the insecure `RandomChallenger` (no Fiat-Shamir binding) into a
+# non-test build. Off by default so real proofs *cannot* reference it — see
+# `flock-transcript::challenger`. This feature supports benchmarks and examples only.
+# flock-prover enables it for development targets. Never use it for real proofs.
+unsound-challenger = ["flock-transcript/unsound-challenger"]
+
+# Compile the zero-knowledge test aids that choose the prover's randomness
+# (`ZkRandomness::from_seed`, `ZkRandomness::with_explicit_words`). Off by
+# default so that a production build cannot make a proof from chosen or
+# repeated randomness; enabled only by test and development targets.
+zk-test-aids = []
+# Measurement aid: when the environment variable FLOCK_ZK_TEST_SEED is set,
+# every fresh zero-knowledge seed is derived from it and a call counter, so two
+# builds can be compared on byte-identical proofs at full size. Never enable it
+# in a build that makes real proofs: the proofs are then not zero-knowledge.
+zk-test-seed-env = []
+
+[dependencies]
+flock-field = { workspace = true }
+flock-merkle = { workspace = true }
+flock-transcript = { workspace = true }
+flock-hash = { workspace = true }
+flock-multilinear = { workspace = true }
+flock-parallel = { workspace = true }
+rayon = { workspace = true }
+sha2 = { workspace = true }
+rand_core = { workspace = true }
+blake3 = { workspace = true, features = ["rayon"] }
+serde = { workspace = true }
+bincode = { workspace = true }
+toml = { workspace = true }
+# Operating-system randomness for the zero-knowledge prover's seed
+# (`zk::randomness::ZkRandomness::fresh`); nothing else uses it.
+getrandom = "0.3"
+
+[dev-dependencies]
+# Used by `LigeritoSecurityConfig` serde round-trip tests.
+serde_json = { workspace = true }
+flock-transcript = { workspace = true, features = ["unsound-challenger"] }
+
+[lints]
+workspace = true

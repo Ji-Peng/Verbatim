@@ -1,0 +1,53 @@
+[package]
+name = "verbatim-jpeg"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0 OR MIT"
+description = "One Flock proof binding a hashed JPEG file to its hidden quantized coefficients, with coefficient-domain edits (crop, grayscale, redaction) and a pixel-domain downscale."
+
+[dependencies]
+bincode = "1.3"
+circuits-entropy = { path = "../../../circuits-entropy" }
+circuits-pixel = { path = "../../../circuits-pixel" }
+jpeg-ref = { path = "../../../jpeg-ref" }
+flock-core = { path = "../../../flock/crates/flock-core" }
+flock-field = { path = "../../../flock/crates/flock-field" }
+flock-merkle = { path = "../../../flock/crates/flock-merkle" }
+flock-prover = { path = "../../../flock/crates/flock-prover" }
+flock-transcript = { path = "../../../flock/crates/flock-transcript" }
+rayon = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+verbatim-entropy = { path = "../verbatim-entropy" }
+verbatim-hash = { path = "../verbatim-hash" }
+
+[dev-dependencies]
+# The zero-knowledge tests fix the verifier's coins with the insecure `RandomChallenger`
+# and choose the prover's randomness with the zero-knowledge test aids.
+flock-core = { path = "../../../flock/crates/flock-core", features = ["unsound-challenger", "zk-test-aids"] }
+flock-prover = { path = "../../../flock/crates/flock-prover", features = ["zk-test-aids"] }
+flock-transcript = { path = "../../../flock/crates/flock-transcript", features = ["unsound-challenger"] }
+
+[[example]]
+name = "prove-crop"
+path = "examples/prove-crop.rs"
+
+[[example]]
+name = "prove-edit"
+path = "examples/prove-edit.rs"
+
+[[example]]
+name = "verify-edit"
+path = "examples/verify-edit.rs"
+
+[[example]]
+name = "gate-bench"
+path = "examples/gate-bench.rs"
+
+[[example]]
+name = "entropy-witgen"
+path = "examples/entropy-witgen.rs"
+
+[lints]
+workspace = true

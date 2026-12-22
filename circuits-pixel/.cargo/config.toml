@@ -1,0 +1,10 @@
+# `native` targets the build host: AVX-512/AVX2 + (V)PCLMULQDQ on x86-64, NEON + PMULL (`aes`) +
+# SHA2 on aarch64. Kernels are selected at compile time from `target_feature`, so aarch64 Linux and
+# macOS take the same NEON/PMULL paths. `native` also works on macOS; for a reproducible Apple
+# silicon build set RUSTFLAGS, which overrides this file:
+#   RUSTFLAGS="-C target-cpu=apple-m1"   CI and GitHub-hosted M1 runners (runs on every M-series chip)
+#   RUSTFLAGS="-C target-cpu=apple-m4"   M4 / M4 Pro benchmark builds
+# The aarch64-apple-darwin target already enables NEON, AES/PMULL, SHA2 and SHA3 at any target-cpu;
+# the SME2 BLAKE3 kernel (M4 and later) is detected at run time via sysctl.
+[build]
+rustflags = ["-C", "target-cpu=native"]

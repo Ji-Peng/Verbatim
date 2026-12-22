@@ -1,0 +1,8 @@
+mode: zk
+edit: crop 768,1024,1536,2032
+nu: 16
+published blocks: 73152
+setup: 0.651 s
+verify: 0.044 s
+verify (setup included): 0.695 s
+accepted

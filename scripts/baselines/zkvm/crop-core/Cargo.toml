@@ -1,0 +1,10 @@
+[package]
+name = "crop-core"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0 OR MIT"
+description = "Guest logic shared by the zkVM baselines: C2PA-style SHA-256 over the covered bytes of a baseline JPEG, entropy decoding, MCU-aligned crop, canonical re-encoding."
+
+[dependencies]
+
+[workspace]

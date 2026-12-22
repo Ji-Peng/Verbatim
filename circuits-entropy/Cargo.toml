@@ -1,0 +1,33 @@
+[package]
+name = "circuits-entropy"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0 OR MIT"
+description = "Boolean circuits (Flock DSL) for the entropy-coding stage of a baseline JPEG proof"
+
+[dependencies]
+flock-core = { path = "../flock/crates/flock-core" }
+jpeg-ref = { path = "../jpeg-ref" }
+
+[profile.release]
+debug = false
+
+[profile.test]
+opt-level = 3
+
+[workspace]
+
+[lints.clippy]
+# Numeric kernels index several parallel buffers in one loop and the prove/verify
+# entry points take many parameters; the flagged forms are deliberate (the same
+# policy as flock's workspace lints).
+needless_range_loop = "allow"
+too_many_arguments = "allow"
+type_complexity = "allow"
+
+# Test builds: release optimisation without LTO and with parallel codegen, so a test
+# build links several times faster. Benchmarks and paper numbers use `release`.
+[profile.ci]
+inherits = "release"
+lto = false
+codegen-units = 16

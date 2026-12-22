@@ -1,0 +1,39 @@
+=== mac-matrix plan: Darwin arm64, 12 CPUs (8 performance cores), 24 GiB RAM ===
+inputs: synth12 synth30 pixel | modes: zk clear | threads: 8 12 | scaling: 1 2 4 8 for crop grayscale downscale on synth12
+runs per cell and mode: 1 warm-up + 5 timed | downscale FLOCK_LOW_MEMORY: 3
+RUSTFLAGS: -C target-cpu=apple-m4
+cells: 31, with 372 prover + verifier process pairs
+  g1 synth12  crop       threads=8   low_memory=0  ~   108 s
+  g1 synth12  grayscale  threads=8   low_memory=0  ~   108 s
+  g1 synth12  redact     threads=8   low_memory=0  ~   108 s
+  g1 synth12  downscale  threads=8   low_memory=3  ~   479 s
+  g1 pixel    crop       threads=8   low_memory=0  ~   112 s
+  g1 pixel    grayscale  threads=8   low_memory=0  ~   112 s
+  g1 pixel    redact     threads=8   low_memory=0  ~   112 s
+  g1 pixel    downscale  threads=8   low_memory=3  ~   499 s
+  g2 synth30  crop       threads=8   low_memory=0  ~   270 s
+  g2 synth30  grayscale  threads=8   low_memory=0  ~   270 s
+  g2 synth30  redact     threads=8   low_memory=0  ~   270 s
+  g3 synth12  crop       threads=12  low_memory=0  ~    92 s
+  g3 synth12  grayscale  threads=12  low_memory=0  ~    92 s
+  g3 synth12  redact     threads=12  low_memory=0  ~    92 s
+  g3 synth12  downscale  threads=12  low_memory=3  ~   407 s
+  g3 synth30  crop       threads=12  low_memory=0  ~   229 s
+  g3 synth30  grayscale  threads=12  low_memory=0  ~   229 s
+  g3 synth30  redact     threads=12  low_memory=0  ~   229 s
+  g3 pixel    crop       threads=12  low_memory=0  ~    96 s
+  g3 pixel    grayscale  threads=12  low_memory=0  ~    96 s
+  g3 pixel    redact     threads=12  low_memory=0  ~    96 s
+  g3 pixel    downscale  threads=12  low_memory=3  ~   424 s
+  g4 synth12  crop       threads=1   low_memory=0  ~   540 s
+  g4 synth12  grayscale  threads=1   low_memory=0  ~   540 s
+  g4 synth12  downscale  threads=1   low_memory=3  ~  2394 s
+  g4 synth12  crop       threads=2   low_memory=0  ~   302 s
+  g4 synth12  grayscale  threads=2   low_memory=0  ~   302 s
+  g4 synth12  downscale  threads=2   low_memory=3  ~  1340 s
+  g4 synth12  crop       threads=4   low_memory=0  ~   173 s
+  g4 synth12  grayscale  threads=4   low_memory=0  ~   173 s
+  g4 synth12  downscale  threads=4   low_memory=3  ~   766 s
+estimate: build ~15 min, tests ~60 min, matrix ~184 min
+          total ~4.4 h; the model is rough, and twice that is ~8.7 h
+deadline: cells that would end after 20 h are skipped

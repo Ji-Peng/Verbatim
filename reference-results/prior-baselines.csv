@@ -1,0 +1,77 @@
+system,edit,size,phase,seconds,proof_bytes,peak_rss_kb,node_class,cores,threads,pinning,upstream_commit
+hyperveritas,commit,1MP,camera,0.115,NA,238504,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,crop,1MP,prove,7.915,85351200,3308908,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,crop,1MP,verify,2.444,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,grayscale,1MP,prove,9.702,113799984,4081480,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,grayscale,1MP,verify,2.524,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+veritas-mode2,commit,1MP,camera,1.300497,512,898976,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,crop,1MP,prove,2.102325,151498,2241624,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,crop,1MP,verify,0.065224,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,grayscale,1MP,prove,18.678323,189728,16722176,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,grayscale,1MP,verify,0.122755,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,blur,1MP,prove,18.195336,189728,16026488,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,blur,1MP,verify,0.113579,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,resize,1MP,prove,8.384784,182496,8826620,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,resize,1MP,verify,0.034141,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+hyperveritas,commit,33.6MP,camera,3.279,NA,6368676,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,crop,33.6MP,prove,237.21,362980608,96346412,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,crop,33.6MP,verify,56.355,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,grayscale,33.6MP,prove,330.754,483972128,120373716,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,grayscale,33.6MP,verify,50.086,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+veritas-mode1,hash,1MP,camera,0.407352,32,3072,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode1,hash,1MP,prove,7.548870,116216,2636512,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode1,hash,1MP,verify,0.299517,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode1,hash,30MP,camera,12.206805,32,88064,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode1,hash,30MP,prove,284.629872,158200,83936828,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode1,hash,30MP,verify,9.405680,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,commit,30MP,camera,42.302151,512,29085332,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,crop,30MP,prove,19.525476,175827,16156328,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,crop,30MP,verify,0.651141,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,resize,30MP,prove,79.886928,204448,68871572,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,resize,30MP,verify,0.398077,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+vimz,crop,1MP,prove,327.751791,30089,882580,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9505c178cd7767bdbd74857617a6968df699d8de
+vimz,crop,1MP,verify,0.116611,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9505c178cd7767bdbd74857617a6968df699d8de
+vimz,grayscale,1MP,prove,433.433639,30886,1586656,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9505c178cd7767bdbd74857617a6968df699d8de
+vimz,grayscale,1MP,verify,0.218893,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9505c178cd7767bdbd74857617a6968df699d8de
+tilesproof,hash,1MP,camera,4.031883,32,158448,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,crop,1MP,prove,304.830000,25763,9970712,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,crop,1MP,verify,19.440000,0,844536,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,grayscale,1MP,prove,741.040000,25755,15828216,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,grayscale,1MP,verify,21.070000,0,900036,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,resize,1MP,prove,308.350000,25761,9937760,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,resize,1MP,verify,19.800000,0,846376,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+vimz,crop,4K,prove,2045.048948,30918,2027560,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9505c178cd7767bdbd74857617a6968df699d8de
+vimz,crop,4K,verify,0.221711,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9505c178cd7767bdbd74857617a6968df699d8de
+veritas-mode1,hash,12MP,camera,4.886000,32,36864,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode1,hash,12MP,prove,136.704279,150776,41963228,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode1,hash,12MP,verify,3.869909,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+hyperveritas,commit,8.4MP,camera,0.815,NA,1696732,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,crop,8.4MP,prove,59.143,193756608,24433516,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,crop,8.4MP,verify,14.846,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,grayscale,8.4MP,prove,75.64,258340288,30476380,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,grayscale,8.4MP,verify,13.535,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,commit,16.8MP,camera,1.601,NA,3183100,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,crop,16.8MP,prove,123.595,270696864,48812804,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,crop,16.8MP,verify,29.241,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,grayscale,16.8MP,prove,150.004,360927216,60859764,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+hyperveritas,grayscale,16.8MP,verify,26.598,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",915c48a29252067121832ea9c51fdaff5ec9a961
+veritas-mode2,commit,12MP,camera,21.204578,512,14534192,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,crop,12MP,prove,19.722072,171793,16114216,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,crop,12MP,verify,0.701338,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,resize,12MP,prove,80.791315,204448,68256624,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,resize,12MP,verify,0.414354,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,blur,12MP,prove,165.934505,219772,130102228,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,blur,12MP,verify,1.324146,0,NA,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,grayscale,12MP,prove,515.839256,227900,259242852,"EPYC 7763 (AVX2, 976 GB)",16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,grayscale,12MP,verify,2.173250,0,NA,"EPYC 7763 (AVX2, 976 GB)",16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,grayscale,30MP,prove,1055.643423,236092,530237840,"EPYC 7763 (AVX2, 976 GB)",16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,grayscale,30MP,verify,5.918424,0,NA,"EPYC 7763 (AVX2, 976 GB)",16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,blur,30MP,prove,526.454207,227900,258247716,"EPYC 7763 (AVX2, 976 GB)",16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+veritas-mode2,blur,30MP,verify,5.741747,0,NA,"EPYC 7763 (AVX2, 976 GB)",16,32,"wide (32 allocated CPUs, several L3 domains)",9947301146297c883e3c515c367e264eaee24178
+tilesproof,crop,12MP,prove,3478.210000,286552,10138600,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,crop,12MP,verify,227.320000,0,847444,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,grayscale,12MP,prove,8317.330000,286585,15797992,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,grayscale,12MP,verify,236.170000,0,902972,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,hash,12MP,camera,44.657232,32,178460,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,resize,12MP,prove,3434.220000,286595,10188020,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81
+tilesproof,resize,12MP,verify,217.650000,0,848356,EPYC 9355 (AVX-512),16,32,"wide (32 allocated CPUs, several L3 domains)",da4d23d70475b48ad134b0cfa40b70d643f65e81

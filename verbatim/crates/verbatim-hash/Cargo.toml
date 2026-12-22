@@ -1,0 +1,30 @@
+[package]
+name = "verbatim-hash"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0 OR MIT"
+description = "Wired SHA-256 hash-chain circuit and C2PA data-hash CLI built on Flock."
+
+[dependencies]
+bincode = "1.3"
+flock-core = { path = "../../../flock/crates/flock-core" }
+flock-field = { path = "../../../flock/crates/flock-field" }
+flock-merkle = { path = "../../../flock/crates/flock-merkle" }
+flock-prover = { path = "../../../flock/crates/flock-prover" }
+flock-transcript = { path = "../../../flock/crates/flock-transcript" }
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+sha2 = "0.10"
+# The tests fix the verifier's coins with the insecure `RandomChallenger`,
+# and choose the prover's randomness with the zero-knowledge test aids.
+flock-core = { path = "../../../flock/crates/flock-core", features = ["unsound-challenger", "zk-test-aids"] }
+flock-prover = { path = "../../../flock/crates/flock-prover", features = ["zk-test-aids"] }
+flock-transcript = { path = "../../../flock/crates/flock-transcript", features = ["unsound-challenger"] }
+
+[[example]]
+name = "hash-file"
+path = "examples/hash-file.rs"
+
+[lints]
+workspace = true

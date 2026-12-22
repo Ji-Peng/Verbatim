@@ -1,0 +1,21 @@
+date_utc: 2026-11-27T04:54:32Z
+os: Darwin 24.6.0 arm64
+rustflags: -C target-cpu=apple-m4
+env: 
+tests: pass
+--- rustc -Vv
+rustc 1.99.1 (58cf8f9c3 2026-10-13)
+binary: rustc
+commit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67
+commit-date: 2026-10-13
+host: aarch64-apple-darwin
+release: 1.99.1
+LLVM version: 23.1.1
+cargo 1.99.1 (5f94df478 2026-08-27)
+--- git
+commit: 2c7558faac4f48bf70038ed4f6d7097f11fb4322
+dirty files: 0
+--- binaries (sha256)
+9efb41e9134ff4ea9889436251c83312ad85a78b0cf163e085cfbcdf095642b6  prove-edit
+d2ae645c9c71e8818ba0ba40549634c7fd48b84b393edc24bb6a50846e1c8d4c  verify-edit
+8aa72300992d9b4e078c6f7ad16b5944c15feac79d608c716bc42819600df340  extract-claim

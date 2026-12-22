@@ -1,0 +1,5 @@
+	Command being timed: "prove-edit pixel10-1.jpg --crop 768,1024,1536,2032 --zk"
+	User time (seconds): 18.42
+	System time (seconds): 1.12
+	Maximum resident set size (kbytes): 8703181
+	Exit status: 0

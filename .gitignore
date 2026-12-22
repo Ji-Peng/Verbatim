@@ -1,0 +1,11 @@
+target/
+/corpus/real/*
+/corpus/synthetic/
+/results/
+/baseline-work/
+/prior-out/
+/zkvm-results/
+*.tar.gz
+.DS_Store
+__pycache__/
+*.pyc

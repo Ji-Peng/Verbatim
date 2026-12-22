@@ -1,0 +1,40 @@
+[package]
+name = "verbatim-c2pa"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0 OR MIT"
+description = "Public-claim C2PA manifest extraction, verification, and provenance glue for Verbatim JPEG edit proofs."
+
+[dependencies]
+ciborium = "0.2"
+der = { version = "0.7", features = ["alloc", "oid", "pem"] }
+p256 = "0.13"
+p384 = "0.13"
+rsa = { version = "0.9", features = ["sha2"] }
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+spki = "0.7"
+verbatim-jpeg = { path = "../verbatim-jpeg" }
+x509-cert = { version = "0.2", features = ["pem"] }
+
+[[bin]]
+name = "extract-claim"
+path = "src/bin/extract-claim.rs"
+
+[[bin]]
+name = "verify-claim"
+path = "src/bin/verify-claim.rs"
+
+[[bin]]
+name = "verify-provenance"
+path = "src/bin/verify-provenance.rs"
+
+[dev-dependencies]
+jpeg-ref = { path = "../../../jpeg-ref" }
+
+[[example]]
+name = "gen-synthetic"
+path = "examples/gen-synthetic.rs"
+
+[lints]
+workspace = true

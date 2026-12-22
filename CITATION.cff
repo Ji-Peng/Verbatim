@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it using the metadata below."
+title: "Verbatim: Zero-Knowledge Proofs of Photo Edits for Cameras Already on the Market"
+type: software
+version: "0.1.0"
+license:
+  - MIT
+  - Apache-2.0
+authors:
+  - family-names: "Zhang"
+    given-names: "Jipeng"
+    orcid: "https://orcid.org/0000-0002-0679-7212"
+  - family-names: "Zhang"
+    given-names: "Jiaheng"
+    orcid: "https://orcid.org/0000-0002-7950-7845"
+repository-code: "https://github.com/Ji-Peng/Verbatim"
+# Post-acceptance archival deposit metadata (to be populated upon Zenodo release):
+# doi: "10.5281/zenodo.XXXXXXX"
+# date-released: "2027-XX-XX"
+keywords:
+  - zero-knowledge proofs
+  - media provenance
+  - C2PA
+  - JPEG
+  - SHA-256
+  - binary fields

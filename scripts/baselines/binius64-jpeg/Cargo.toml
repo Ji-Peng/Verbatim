@@ -1,0 +1,28 @@
+[workspace]
+
+[package]
+name = "binius64-jpeg"
+version = "0.1.0"
+edition = "2024"
+description = "Same-statement Binius64 baseline for Verbatim (SHA-256 over covered JPEG bytes + baseline entropy decoding)"
+
+[dependencies]
+anyhow = "1.0"
+binius-circuits = { git = "https://github.com/binius-zk/binius64.git", rev = "487127b4af96f5d0c0bf2c960fcd0c706ef13b11" }
+binius-core = { git = "https://github.com/binius-zk/binius64.git", rev = "487127b4af96f5d0c0bf2c960fcd0c706ef13b11" }
+binius-frontend = { git = "https://github.com/binius-zk/binius64.git", rev = "487127b4af96f5d0c0bf2c960fcd0c706ef13b11" }
+binius-hash = { git = "https://github.com/binius-zk/binius64.git", rev = "487127b4af96f5d0c0bf2c960fcd0c706ef13b11" }
+binius-hash-prover = { git = "https://github.com/binius-zk/binius64.git", rev = "487127b4af96f5d0c0bf2c960fcd0c706ef13b11" }
+binius-prover = { git = "https://github.com/binius-zk/binius64.git", rev = "487127b4af96f5d0c0bf2c960fcd0c706ef13b11", default-features = false }
+binius-utils = { git = "https://github.com/binius-zk/binius64.git", rev = "487127b4af96f5d0c0bf2c960fcd0c706ef13b11" }
+binius-verifier = { git = "https://github.com/binius-zk/binius64.git", rev = "487127b4af96f5d0c0bf2c960fcd0c706ef13b11" }
+clap = { version = "4.5", features = ["derive"] }
+digest = "0.11"
+jpeg-ref = { path = "../../../jpeg-ref" }
+rand = "0.10"
+rayon = "1.10"
+sha2 = "0.11"
+
+[profile.release]
+lto = "thin"
+debug = false

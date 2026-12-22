@@ -1,0 +1,14 @@
+**/target/
+.git/
+docs/
+tools/
+results/
+baseline-work/
+prior-out/
+zkvm-results/
+corpus/real/
+corpus/synthetic/
+verbatim/scripts/
+*.tar.gz
+**/__pycache__/
+*.pyc

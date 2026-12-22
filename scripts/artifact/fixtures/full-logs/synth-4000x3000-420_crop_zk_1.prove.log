@@ -1,0 +1,13 @@
+# platform: EPYC 9755 16c (AVX-512)
+# low_memory: 0
+file: synth-4000x3000-420.jpg
+mode: zk
+image: 4000x3000 4:2:0, 47000 MCUs (250x188)
+edit: crop 0,0,1024,1024 (published: 4096 MCUs, 24576 blocks)
+setup: 0.452 s
+witness generation: 0.152 s (file witness 0.078 s, online phase 0.074 s)
+prove: 0.789 s
+verify: 0.039 s (accepted)
+proof bytes: 827643
+peak RSS: 6606029 KiB
+digest: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef

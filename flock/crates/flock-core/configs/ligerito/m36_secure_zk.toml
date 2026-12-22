@@ -1,0 +1,153 @@
+m = 36
+log_n = 29
+initial_k = 6
+target_security_bits = 139
+analysis_version = "f256_split_udr_query128_zk_extended_l0_pair_fold_union_over_ben_sasson_2025_cor_1_4"
+field = "f256"
+hash = "blake3"
+grinding_step = "post_commit_pre_queries"
+zk_ext_len = 369
+zk_mask_lanes = 2
+
+[[levels]]
+log_inv_rate = 1
+log_msg_cols = 23
+log_num_interleaved = 6
+k_recursive = 6
+regime = "udr"
+proximity_loss = 0.0
+queries = 309
+grinding_bits = 11
+fold_grinding_bits = 0
+claim_batch_grinding_bits = 11
+consistency_batch_grinding_bits = 15
+ood_samples = 0
+target_security_bits = 139
+expected_eps_pg_bits = 229.0
+expected_eps_query_bits = 128.2
+expected_eps_claim_batch_bits = 128.0
+expected_eps_sumcheck_bits = 255.0
+expected_eps_consistency_batch_bits = 124.8
+
+[[levels]]
+log_inv_rate = 2
+log_msg_cols = 20
+log_num_interleaved = 4
+k_recursive = 4
+regime = "udr"
+proximity_loss = 0.0
+queries = 189
+grinding_bits = 11
+fold_grinding_bits = 0
+claim_batch_grinding_bits = 11
+consistency_batch_grinding_bits = 14
+ood_samples = 0
+target_security_bits = 139
+expected_eps_pg_bits = 232.4
+expected_eps_query_bits = 128.2
+expected_eps_claim_batch_bits = 128.0
+expected_eps_sumcheck_bits = 255.0
+expected_eps_consistency_batch_bits = 125.0
+
+[[levels]]
+log_inv_rate = 3
+log_msg_cols = 17
+log_num_interleaved = 4
+k_recursive = 4
+regime = "udr"
+proximity_loss = 0.0
+queries = 155
+grinding_bits = 11
+fold_grinding_bits = 0
+claim_batch_grinding_bits = 11
+consistency_batch_grinding_bits = 14
+ood_samples = 0
+target_security_bits = 139
+expected_eps_pg_bits = 234.2
+expected_eps_query_bits = 128.7
+expected_eps_claim_batch_bits = 128.0
+expected_eps_sumcheck_bits = 255.0
+expected_eps_consistency_batch_bits = 125.0
+
+[[levels]]
+log_inv_rate = 4
+log_msg_cols = 14
+log_num_interleaved = 4
+k_recursive = 4
+regime = "udr"
+proximity_loss = 0.0
+queries = 141
+grinding_bits = 11
+fold_grinding_bits = 0
+claim_batch_grinding_bits = 11
+consistency_batch_grinding_bits = 14
+ood_samples = 0
+target_security_bits = 139
+expected_eps_pg_bits = 236.1
+expected_eps_query_bits = 128.7
+expected_eps_claim_batch_bits = 128.0
+expected_eps_sumcheck_bits = 255.0
+expected_eps_consistency_batch_bits = 125.0
+
+[[levels]]
+log_inv_rate = 5
+log_msg_cols = 11
+log_num_interleaved = 4
+k_recursive = 4
+regime = "udr"
+proximity_loss = 0.0
+queries = 134
+grinding_bits = 11
+fold_grinding_bits = 0
+claim_batch_grinding_bits = 11
+consistency_batch_grinding_bits = 14
+ood_samples = 0
+target_security_bits = 139
+expected_eps_pg_bits = 238.0
+expected_eps_query_bits = 128.0
+expected_eps_claim_batch_bits = 128.0
+expected_eps_sumcheck_bits = 255.0
+expected_eps_consistency_batch_bits = 125.0
+
+[[levels]]
+log_inv_rate = 6
+log_msg_cols = 8
+log_num_interleaved = 4
+k_recursive = 4
+regime = "udr"
+proximity_loss = 0.0
+queries = 131
+grinding_bits = 11
+fold_grinding_bits = 0
+claim_batch_grinding_bits = 11
+consistency_batch_grinding_bits = 14
+ood_samples = 0
+target_security_bits = 139
+expected_eps_pg_bits = 240.0
+expected_eps_query_bits = 128.0
+expected_eps_claim_batch_bits = 128.0
+expected_eps_sumcheck_bits = 255.0
+expected_eps_consistency_batch_bits = 125.0
+
+[[levels]]
+log_inv_rate = 7
+log_msg_cols = 5
+log_num_interleaved = 4
+k_recursive = 4
+regime = "udr"
+proximity_loss = 0.0
+queries = 130
+grinding_bits = 11
+fold_grinding_bits = 0
+claim_batch_grinding_bits = 11
+consistency_batch_grinding_bits = 14
+ood_samples = 0
+target_security_bits = 139
+expected_eps_pg_bits = 242.0
+expected_eps_query_bits = 128.3
+expected_eps_claim_batch_bits = 128.0
+expected_eps_sumcheck_bits = 255.0
+expected_eps_consistency_batch_bits = 125.0
+
+[final_block]
+yr_log_n = 5

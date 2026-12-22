@@ -1,0 +1,5 @@
+mode: zk
+setup: 0.660 s
+verify: 0.045 s
+verify (setup included): 0.705 s
+accepted

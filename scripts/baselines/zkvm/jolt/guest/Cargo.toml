@@ -1,0 +1,26 @@
+[package]
+name = "crop-jolt-guest"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[features]
+guest = []
+
+[dependencies]
+crop-core = { path = "../../crop-core" }
+jolt = { package = "jolt-sdk", git = "https://github.com/a16z/jolt", rev = "fe1cc67" }
+jolt-inlines-sha2 = { git = "https://github.com/a16z/jolt", rev = "fe1cc67" }
+# Byte-vector arguments need serde's `alloc` support in the no_std guest.
+serde = { version = "1", default-features = false, features = ["alloc"] }
+
+[lib]
+test = false
+doctest = false
+bench = false
+
+[[bin]]
+name = "crop-jolt-guest"
+path = "src/main.rs"
+test = false
+bench = false

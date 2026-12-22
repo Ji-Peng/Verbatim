@@ -1,0 +1,4 @@
+test CA: <artifact-root>/results/mac-matrix-20261127T044540Z/inputs/test-ca.pem
+file                             dims   samp     file_B      ecs_B  stuffed   exclusions asset_hash
+synth-4000x3000-420.jpg     4000x3000 4:2:0     455966     453402     1296       2:1633 6d9716cb3eb33c0afc9e448ba188361db286fc882173fdfcb9ca09bf33b0daba
+synth-6000x5000-420.jpg     6000x5000 4:2:0    1127785    1125221     3186       2:1633 d892c440033c0ab26f813ebd123289a0df492bc1a7e7b30d440626950807ec5b

@@ -1,0 +1,13 @@
+[package]
+name = "crop-native"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0 OR MIT"
+description = "Native run of the zkVM crop guest logic: writes the statement and the cropped file, and cross-checks the crop's coefficients with jpeg-ref."
+
+[dependencies]
+crop-core = { path = "../crop-core" }
+jpeg-ref = { path = "../../../../jpeg-ref" }
+sha2 = "0.10"
+
+[workspace]

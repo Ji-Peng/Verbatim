@@ -1,0 +1,9 @@
+file	geometry	binding	extract_claim	check_only	digest	resize2	verdict	reason
+pixel10-1.jpg	3072x4080 4:2:0	hash.data	ok	pass	match	pass	ACCEPTED	-
+pixel10-2.jpg	4000x3000 4:2:0	multi-asset	ok	pass	match	pass	ACCEPTED	-
+nikon-z9-fwA5.0d-boxhash.jpg	5392x3592 4:2:2	hash.boxes	ok	pass	match	no	ACCEPTED	-
+sony-a7siii-cbc-lr.jpg	4000x2672 4:4:4	hash.data	ok	pass	match	no	ACCEPTED	-
+leica-m11p-captureone.jpg	2048x1538 4:4:4	hash.data	ok	pass	match	no	ACCEPTED	-
+leica-m11p-fw2.6.1-cc0.jpg	9504x6320 4:2:2	hash.data	ok	pass	mismatch	-	REJECTED	digest mismatch (modified pre-upload)
+apple-iphone12-iptc.jpg	4032x3024 4:2:0	hash.data	bad-sig	pass	match	-	REJECTED	invalid C2PA claim/signature
+dw-vita-progressive.jpg	-	hash.data	ok	reject	-	-	REJECTED	progressive JPEG (SOF2)
